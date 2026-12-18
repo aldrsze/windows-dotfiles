@@ -1,4 +1,4 @@
-// Windows copy of shared/vscodium/user/settings.json.
+// Windows copy of linux-dotfiles/.config/VSCodium/User/settings.json.
 // Keep the two files in sync; only the Windows-only keys at the bottom differ.
 {
   "workbench.layoutControl.enabled": false,

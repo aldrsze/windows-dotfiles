@@ -38,7 +38,7 @@ packages.md        versions installed on this machine
 - Windows PowerShell 5.1 gets the same profile minus `eza`
 - PSCompletions adds Tab menus for git, winget, oh-my-posh, eza, fd, rg, bat,
   fzf, zoxide, gh, delta, dotnet, pwsh, opencode and wt
-- VSCodium settings: the shared settings plus two Windows-only keys
+- VSCodium settings: the Linux settings plus two Windows-only keys
 
 The package script also installs six tools:
 
