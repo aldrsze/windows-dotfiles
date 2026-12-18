@@ -29,3 +29,4 @@ Install-Item "$repo\powershell\pwsh\Microsoft.PowerShell_profile.ps1" "$env:USER
 Install-Item "$repo\powershell\windows-powershell\Microsoft.PowerShell_profile.ps1" "$env:USERPROFILE\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1"
 Install-Item "$repo\ohmyposh\arch.omp.json" "$env:USERPROFILE\.config\ohmyposh\arch.omp.json"
 Install-Item "$repo\vscodium\user\settings.json" "$env:APPDATA\VSCodium\User\settings.json"
+Read-Host "Press Enter to close"

@@ -65,3 +65,4 @@ if (-not $PSCompletions) {
         psc add $tool | Out-Null
     }
 }
+Read-Host "Press Enter to close"
