@@ -6,8 +6,8 @@ VSCodium, plus the scripts that put them in place.
 ## Install
 
 ```powershell
-irm https://raw.githubusercontent.com/aldrsze/windows-dotfiles/main/scripts/windows-packages.ps1 | iex
-irm https://raw.githubusercontent.com/aldrsze/windows-dotfiles/main/scripts/windows-setup.ps1 | iex
+irm "https://raw.githubusercontent.com/aldrsze/windows-dotfiles/main/scripts/windows-packages.ps1" | iex
+irm "https://raw.githubusercontent.com/aldrsze/windows-dotfiles/main/scripts/windows-setup.ps1" | iex
 ```
 
 Both are safe to run twice. Anything they replace is copied to `<name>.bak`
