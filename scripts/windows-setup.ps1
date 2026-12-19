@@ -2,8 +2,16 @@
 # Anything it replaces is copied to <name>.bak first.
 $ErrorActionPreference = "Stop"
 
-$scripts = Split-Path -Parent $MyInvocation.MyCommand.Path
-$repo = Split-Path -Parent $scripts
+$tmp = Join-Path $env:TEMP "windows-dotfiles-install"
+$zip = Join-Path $tmp "main.zip"
+if (Test-Path $tmp) {
+    Remove-Item $tmp -Recurse -Force
+}
+New-Item -ItemType Directory -Path $tmp | Out-Null
+
+Invoke-WebRequest -Uri "https://github.com/aldrsze/windows-dotfiles/archive/refs/heads/main.zip" -OutFile $zip
+Expand-Archive -Path $zip -DestinationPath $tmp -Force
+$repo = Join-Path $tmp "windows-dotfiles-main"
 
 function Install-Item {
     param([string]$Source, [string]$Target)
@@ -29,4 +37,4 @@ Install-Item "$repo\powershell\pwsh\Microsoft.PowerShell_profile.ps1" "$env:USER
 Install-Item "$repo\powershell\windows-powershell\Microsoft.PowerShell_profile.ps1" "$env:USERPROFILE\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1"
 Install-Item "$repo\ohmyposh\arch.omp.json" "$env:USERPROFILE\.config\ohmyposh\arch.omp.json"
 Install-Item "$repo\vscodium\user\settings.json" "$env:APPDATA\VSCodium\User\settings.json"
-Read-Host "Press Enter to close"
+Remove-Item $tmp -Recurse -Force

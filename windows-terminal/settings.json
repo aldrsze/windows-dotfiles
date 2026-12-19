@@ -34,7 +34,12 @@
             "font":
             {
                 "builtinGlyphs": false,
-                "face": "JetBrainsMono Nerd Font"
+                "face": "JetBrainsMono Nerd Font",
+                "features":
+                {
+                    "calt": 0,
+                    "liga": 0
+                }
             },
             "opacity": 80,
             "padding": "10",
