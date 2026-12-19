@@ -22,15 +22,15 @@ Install-WingetPackage "VSCodium.VSCodium"
 Install-WingetPackage "eza-community.eza"
 Install-WingetPackage "sharkdp.fd"
 Install-WingetPackage "BurntSushi.ripgrep.MSVC"
-
 # Extra tools: short command examples, readable files and diffs,
-# fuzzy finding, fast folder jumping, GitHub from the terminal.
+# fuzzy finding, fast folder jumping, GitHub from the terminal, markdown viewer.
 Install-WingetPackage "dbrgn.tealdeer"
 Install-WingetPackage "sharkdp.bat"
 Install-WingetPackage "junegunn.fzf"
 Install-WingetPackage "ajeetdsouza.zoxide"
 Install-WingetPackage "GitHub.cli"
 Install-WingetPackage "dandavison.delta"
+Install-WingetPackage "charmbracelet.glow"
 
 # PowerShell modules that are not on winget.
 function Install-PSModule {
