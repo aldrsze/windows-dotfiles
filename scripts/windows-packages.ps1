@@ -45,24 +45,7 @@ function Install-PSModule {
     Install-Module $Name -Scope CurrentUser -Force
 }
 
-# Tab-completion menus for common tools.
-Install-PSModule "PSCompletions"
-
-# Which tools get a Tab menu. Add or remove names here.
-$completionTools = "git", "winget", "oh-my-posh", "eza", "fd", "rg", "bat",
-    "fzf", "zoxide", "gh", "delta", "dotnet", "pwsh", "opencode", "wt"
-
 # Settings the tools need before they are useful.
 git config --global core.pager delta
 tldr --update
-
-# Last, so a broken module cannot stop the install above.
-Import-Module PSCompletions
-if (-not $PSCompletions) {
-    Write-Host "PSCompletions did not load, skipping Tab menus"
-} else {
-    foreach ($tool in $completionTools) {
-        psc add $tool | Out-Null
-    }
-}
-Read-Host "Press Enter to close"
+read-host "press enter to close: "
