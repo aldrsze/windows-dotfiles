@@ -1,5 +1,7 @@
 # Suggestions from my own history.
-Set-PSReadLineOption -PredictionSource History
+if (-not [Console]::IsOutputRedirected) {
+    Set-PSReadLineOption -PredictionSource History
+}
 Set-PSReadLineKeyHandler -Key Tab -Function MenuComplete
 
 # Tab-completion menus for common tools.
